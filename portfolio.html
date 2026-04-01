@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Nikshipta's digital portfolio</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      .page {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      .buttones {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        padding: 10px;
+        padding-top: 50px;
+      }
+
+      .main {
+        background: rgb(0, 0, 0);
+        color: white;
+        margin-top: 100px;
+        padding: 0;
+        width: 100%;
+      }
+
+      .container {
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+        height: 200px;
+        border: 1px solid black;
+        position: relative;
+        padding-right: 80px;
+        padding-top: 50px;
+      }
+
+      .box {
+        width: fit-content;
+        height: fit-content;
+        background-color: rgb(43, 45, 45);
+        border: 1px solid rgb(54, 54, 58);
+      }
+
+      .box:hover{
+        cursor: pointer;
+      }
+
+      .images {
+        width: auto;
+        height: 250px;
+      }
+
+      .footer {
+        background-color: #333;
+        color: white;
+        padding: 10px;
+        height: 200px;
+        text-align: center;
+        flex-shrink: 0;
+      }
+
+      h2{
+        text-align: center;
+        padding-top: 30px;
+      }
+
+      .h2{
+        font-size: medium;
+      }
+      .main-hidden{
+        font-size: larger;
+      }
+
+      .box:href{
+        src: url(https://nikki2507-lang.github.io/softwere/calc.htm);
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>Nikshipta's digital portfolio</h2>
+    <div class="page">
+      <div class="buttones">
+        <button id="aboutmeBtn">About me</button>
+        <button id="toggleBtn" onclick="hideShow()">Show</button>
+      </div>
+
+      <div id="main" class="main hidden">
+        
+        <hr color="black" />
+
+        <div id="projects">
+          <p>veneien westwood website dupe</p>
+          <p>One of my first websites I worded on, designed and built this responsive multi-page website as part of foundational training in front-end development using HTML 
+            and CSS. The project focused on structuring semantic content, implementing modern layout techniques (Flexbox/Grid), and 
+            ensuring visual consistency across devices. Through this, I developed an understanding of web design principles, accessibility, 
+            and clean UI structuring, forming a strong base for further full-stack development.</p>
+
+          <div class="container">
+            <div class="box">
+              <img class="images" src="1.png" alt="Project preview" href="https://nikki2507-lang.github.io/softwere/calc.htm"/>
+            </div>
+          </div>
+
+          <hr color="black" />
+          <hr color="black" />
+          <hr />
+
+          <p>Exam time seating arrangement softwere</p>
+          <p>Developed a rule-based seating arrangement system designed to assist teachers in minimizing academic 
+            dishonesty during examinations. The software allows users to input a variable number of students and assigns 
+            seating positions such that students enrolled in the same subject are not placed adjacent to one another, while still 
+            maintaining classroom constraints. This project demonstrates problem-solving through algorithmic thinking, conditional 
+            logic, and user-centered design, with practical real-world application in academic environments.</p>
+
+          <div class="container">
+            <div class="box"></div>
+              <img class="images" src="2.png" alt="Project preview"/ url="https://nikki2507-lang.github.io/softwere/calc.htm">
+          </div>
+
+          <hr color="black" />
+          <hr color="black" />
+          <hr />
+
+          <p>Java script Calculator</p>
+          <p>Created a fully functional, interactive calculator using JavaScript, marking my entry into programming logic and dynamic 
+            web applications. The calculator performs real-time arithmetic operations while handling user input, operator precedence, 
+            and edge cases. This project strengthened my understanding of DOM manipulation, event handling, and debugging, and represents 
+            my transition from static design to functional programming.</p>
+
+          <div class="container">
+            <div class="box"></div>
+              <img class="images" src="3.png" alt="Project preview" href=""/>
+          </div>
+
+          <hr color="black" />
+          <hr color="black" />
+          <hr />
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+        <p>Have any questions?</p>
+        <p>Contact now</p>
+    </div>
+
+    <script src="portfolio.js"></script>
+  </body>
+</html>
